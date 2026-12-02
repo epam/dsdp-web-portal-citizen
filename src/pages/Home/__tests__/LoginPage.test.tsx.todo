@@ -1,0 +1,161 @@
+import React from 'react';
+import { Redirect } from 'react-router';
+import Button from '#web-components/components/Button';
+
+import LoginPage from '../LoginPage';
+
+vi.mock('hooks/useAuthentication', () => vi.fn());
+vi.mock('hooks/useQuery', () => vi.fn());
+
+vi.mock('react-router', () => {
+  const router = vi.requireActual('react-router');
+  return {
+    ...router,
+    useLocation: () => ({ state: {} }),
+  };
+});
+
+vi.mock('@material-ui/core', () => ({
+  ...vi.requireActual('@material-ui/core'),
+  useMediaQuery: vi.fn(),
+}));
+
+const useAuthenticationMock = vi.mocked(useAuthentication);
+const useQueryMock = vi.mocked(useQuery);
+
+describe('LoginPage', () => {
+  // Setup default mock values
+  const mockDispatch = jest.fn();
+  const mockLogin = jest.fn();
+  const mockClear = jest.fn();
+  const mockHistoryPush = jest.fn();
+  const mockTranslate = jest.fn((key) => key);
+
+  beforeEach(() => {
+    jest.clearAllMocks();
+
+    // Setup mock return values
+    useAuthenticationMock.mockReturnValue({
+      authenticated: false,
+      login: mockLogin,
+      clear: mockClear,
+    });
+
+    useDispatchMock.mockReturnValue(mockDispatch);
+
+    useHistoryMock.mockReturnValue({
+      push: mockHistoryPush,
+    });
+
+    useLocationMock.mockReturnValue({
+      state: {},
+    });
+
+    useLocalProcessDefinitionsMock.mockReturnValue({
+      groupedProcessDefinitions: {
+        groups: [
+          {
+            name: 'Group 1',
+            processDefinitions: [
+              { id: 'process1', name: 'Process 1' },
+              { id: 'process2', name: 'Process 2' },
+            ],
+          },
+        ],
+        ungrouped: [
+          { id: 'process3', name: 'Process 3' },
+        ],
+      },
+      isLoading: false,
+    });
+
+    useTranslationMock.mockReturnValue({
+      t: mockTranslate,
+      i18n: {
+        t: mockTranslate,
+        language: 'en',
+        changeLanguage: jest.fn(),
+      },
+    });
+  });
+
+  it('should call logout rendered if user already authenticated', () => {
+    useAuthenticationMock.mockReturnValue({ authenticated: true, logout: vi.mock });
+    useQueryMock.mockReturnValue({ has: () => true });
+    const spy = vi.spyOn(useAuthentication(), 'logout');
+    shallow(<LoginPage />);
+    expect(spy).toHaveBeenCalled();
+  });
+  it('should call login on login button clicked', () => {
+    useAuthenticationMock.mockReturnValue({ authenticated: false, login: vi.mock });
+    useQueryMock.mockReturnValue({ has: () => true });
+    const spy = vi.spyOn(useAuthentication(), 'login');
+    const wrapper = shallow(<LoginPage />);
+    const publicLayout = wrapper.findWhere((node) => node.type() === 'PublicLayout');
+
+    expect(publicLayout.exists()).toBeTruthy();
+    expect(publicLayout.prop('isLoading')).toBe(false);
+    expect(publicLayout.prop('onLoginClick')).toBe(mockLogin);
+  });
+
+  it('should render Typewriter with correct props', () => {
+    const wrapper = shallow(<LoginPage />);
+    const typewriter = wrapper.findWhere((node) => node.type() === 'Typewriter');
+
+    expect(typewriter.exists()).toBeTruthy();
+    expect(typewriter.prop('infinity')).toBe(true);
+    expect(typewriter.prop('speed')).toBe(150);
+    expect(typewriter.prop('delayBetweenStrings')).toBe(1500);
+    expect(typewriter.prop('text')).toEqual([
+      mockTranslate('login.typewriterTexts.startBusiness'),
+      mockTranslate('login.typewriterTexts.registerCar'),
+      mockTranslate('login.typewriterTexts.applyAssistance'),
+    ]);
+  });
+
+  xit('should update search string when SearchInput changes', () => {
+    const wrapper = shallow(<LoginPage />);
+    const searchInput = wrapper.findWhere((node) => node.type() === 'SearchInput');
+
+    expect(searchInput.exists()).toBeTruthy();
+
+    searchInput.prop('onSearch')('test search');
+    wrapper.update();
+
+    expect(wrapper.findWhere((node) => node.type() === 'SearchInput').prop('value')).toBe('test search');
+  });
+
+  it('should update search string when clicking on suggestion buttons', () => {
+    mockTranslate
+      .mockImplementation((key) => (key === 'login.buttonLabels.openingMicroBusiness'
+        ? 'Opening Micro Business' : key));
+
+    const wrapper = shallow(<LoginPage />);
+    const buttons = wrapper.find('Button').filterWhere(
+      (button) => button.prop('variant') === ButtonVariants.tertiary,
+    );
+
+    expect(buttons.length).toBeGreaterThan(0);
+
+    // Simulate click by calling the onClick handler directly
+    buttons.first().prop('onClick')?.('hello' as any);
+    wrapper.update();
+
+    // Check that the search input value was updated
+    expect(wrapper.findWhere((node) => node.type() === 'SearchInput').prop('value')).toBe('Opening Micro Business');
+  });
+
+  it('should navigate to service description when clicking on a process definition', () => {
+    const wrapper = shallow(<LoginPage />);
+
+    // Find PopularServices component
+    const popularServices = wrapper.findWhere((node) => node.type() === 'PopularServices');
+    expect(popularServices.exists()).toBeTruthy();
+
+    // Call the onProcessDefinitionClick prop with a process ID
+    popularServices.prop('onProcessDefinitionClick')('process1');
+
+    // Check that history.push was called with the correct route
+    expect(mockHistoryPush).toHaveBeenCalledWith(ROUTES.SERVICE_DESCRIPTION.replace(':serviceId', 'process1'));
+  });
+});

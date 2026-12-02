@@ -1,0 +1,25 @@
+import React from 'react';
+import { shallow } from 'enzyme';
+import Button from '#web-components/components/Button';
+import ActiveProcessInstanceTableAction from '../ActiveProcessInstanceTableAction';
+
+vi.mock('react-redux', () => {
+  const redux = vi.requireActual('react-redux');
+  return {
+    ...redux,
+    useDispatch: vi.fn(),
+  };
+});
+
+describe('ActiveProcessInstanceTableAction', () => {
+  const props: any = {
+    id: 'id',
+  };
+
+  it('should render button', () => {
+    const wrapper = shallow(
+      <ActiveProcessInstanceTableAction {...props} />,
+    );
+    expect(wrapper.find(Button).exists()).toBeTruthy();
+  });
+});

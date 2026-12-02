@@ -1,0 +1,1071 @@
+{
+  "text": {
+    "appTitle": "",
+    "metaTags": {
+      "title": "Citizen Portal",
+      "description": "Citizen Portal"
+    }
+  },
+  "errors": {
+    "validation": {
+      "required": "Required field",
+      "emailBlacklist": "Services are not permitted under applicable legal requirements.",
+      "CSV_VALIDATION_ERROR": "Uploaded data format doesn't match the expected database structure. Please review your entries.",
+      "LIST_SIZE_VALIDATION_ERROR": "Exceeds maximum record limit of {{max}}.",
+      "CSV_ENCODING_ERROR": "Please use CSV format with UTF-8 encoding.",
+      "CSV_PARSING_ERROR": "Mismatch in a data structure. Please verify that the uploaded CSV matches the required database format."
+    },
+    "notFound": {
+      "message": "Page not found.",
+      "description": "The webpage you're looking for cannot be found. Please check the URL or try a different one."
+    },
+    "forbidden": {
+      "message": "Access Denied.",
+      "description": "Please contact the administrator to check your permissions.",
+      "backToStart": "Back to Login page"
+    },
+    "notification": {
+      "default": {
+        "title": "Sorry, something went wrong.",
+        "message": "Try refreshing the page."
+      },
+      "tryAgain": {
+        "message": "Please try again."
+      },
+      "paymentFailed": {
+        "title": "Payment failed",
+        "message": "The payment was not completed. Please check your service history or try again."
+      },
+      "tryAgainLater": {
+        "message": "Please try again later."
+      },
+      "rateLimit": {
+        "title": "We couldn't process your request",
+        "description": "The allowed number of requests has been exceeded. Please try again later."
+      },
+      "dataLoad": {
+        "title": "Oops!",
+        "description": "Unable to complete your request. Failed to get data from the server. Please refresh the page to try again."
+      },
+      "permission": {
+        "message": "You don't have permission to access this record."
+      },
+      "conflict": {
+        "message": "Data structure conflict. Please check your entries against the database format."
+      },
+      "contactUs": {
+        "title": "Something went wrong."
+      },
+      "helpButton": "Need help?",
+      "errorModal": {
+        "title": "Need technical support?",
+        "writeMail": "Email us at:",
+        "copyTraceId": "Include this information in your message:",
+        "emptyTraceId": "Error Trace ID not available.",
+        "description": "For quicker issue resolution, kindly specify the page where the error occurred and any actions taken.",
+        "thanks": "Thank you for helping us become better!"
+      }
+    },
+    "unknown": "Unknown",
+    "supportEmail": {
+      "subject": "Error description",
+      "body": "Please provide a description of the issue below the system error details (do not edit these). Feel free to include screenshots."
+    },
+    "rateLimit": {
+      "description": "You've exceeded the number of allowed requests. Please refresh the page or try again later."
+    },
+    "contactUsRateLimit": "Unable to complete your request. The allowed number of requests has been exceeded. Please try again later.",
+    "captchaScoreBelow": "Your request could not be verified. Please try again.",
+    "captchaUnavailable": "Verification service is temporarily unavailable. Please try again later."
+  },
+  "actions": {
+    "close": "Close",
+    "cancel": "Cancel"
+  },
+  "components": {
+    "tagsContainer": {
+      "showMoreTags": "+{{count}} more"
+    },
+    "fileUpload": {
+      "title": "File attachments",
+      "tableHeadFile": "File",
+      "tableHeadSize": "Size",
+      "dropAreaAriaLabel": "Drag and drop files here or click to upload",
+      "dropAreaText": "Drag and drop files here or",
+      "uploadFiles": "Upload files",
+      "dropAreaLink": "Click to upload",
+      "removeFileAriaLabel": "Remove {{name}}",
+      "uploadFailed": "File upload failed. Please try again.",
+      "queued": "Waiting...",
+      "restrictionsTooltip": "Max {{maxFiles}} files, {{maxTotalSize}} total. Allowed formats: {{extensions}}",
+      "errors": {
+        "maxFiles": "You can upload a maximum of {{count}} files.",
+        "alreadyAdded": "\"{{name}}\" has already been added.",
+        "notAcceptedType": "The file format is not supported.",
+        "emptyFile": "The uploaded file is empty.",
+        "exceedsPerFileLimit": "The file size must not exceed {{size}}.",
+        "exceedsTotalSize": "The total size of all files must not exceed {{size}}."
+      },
+      "hint": {
+        "multiple": "Max file count is {{maxFiles}}, with a total file size not more than {{maxTotalSize}}.",
+        "single": "Max file size is {{maxTotalSize}}."
+      }
+    },
+    "footer": {
+      "tagline": "All-in-one government business portal to start, manage, and grow your company with ease",
+      "copyright": "All rights reserved."
+    },
+    "errorLayout": {
+      "errorTitle": "Error :(",
+      "reloadPageAndContactAdministrator": "Please refresh the page to try again. Contact your administrator for assistance if the error repeats.",
+      "reloadSpecificPageAndContactAdministrator": "\"{{page}}\" could not be displayed. Please refresh the page.",
+      "reloadPage": "Refresh the page",
+      "smthWentWrong": "Sorry, something went wrong.",
+      "backToHome": "Back to Main page",
+      "systemErrorDescription": "Error description",
+      "traceId": "Trace ID",
+      "pageUrl": "Page URL",
+      "needHelp": "Need some help?",
+      "copySystemErrorDescription": "Copy the description of the error to your message and optionally provide additional details."
+    },
+    "header": {
+      "profile": "Profile",
+      "logout": "Sign Out",
+      "backToPortal": "Back to Portal",
+      "toCabinet": "To Cabinet",
+      "signOut": "Sign Out"
+    },
+    "signOutModal": {
+      "title": "Want to sign out?",
+      "body": "For security reasons, your session is managed by the <strong>identity provider</strong>. You will be redirected there to sign out.",
+      "signOut": "Sign out",
+      "cancel": "Cancel"
+    },
+    "table": {
+      "emptyPlaceholder": "No data",
+      "perPage": "Rows per page",
+      "pagination": "{{from}}-{{to}} of {{count}}",
+      "paginationNoCount": "Rows {{from}}-{{to}}",
+      "aria": {
+        "firstPage": "First page",
+        "lastPage": "Last page",
+        "nextPage": "Next page",
+        "prevPage": "Previous page"
+      }
+    },
+    "routerPrompt": {
+      "okText": "Leave page",
+      "cancelText": "Stay on page",
+      "text": "You have unsaved changes. Are you sure you want to leave without saving?",
+      "title": "Leave the page?"
+    },
+    "signWidget": {
+      "digitalSignatureInfoLine1": "The Registers Platform supports the ability to apply digital signatures to registry data and subsequently verify its integrity.",
+      "digitalSignatureInfoLine2": "This feature is currently implemented only for Ukraine using libraries certified by Ukrainian data protection authorities. Implementation of these functions for other regions requires adaptation according to the legal requirements of each specific region and domain.",
+      "readKeyTitle": "Choose your personal key",
+      "signDataTitle": "Sign data",
+      "organization": "Organization",
+      "rnokpp": "RNOKPP",
+      "edrpou": "EDRPOU",
+      "changeKeyButton": "Change key",
+      "signButton": "Sign data",
+      "sideBarContent": "Use only your personalized key. Seals are not accepted.",
+      "errorButtonText": "Back",
+      "qrCode": {
+        "title": "Reading a personal key",
+        "description": "Use your mobile app's scanner from a qualified electronic trust service provider to scan the QR code and follow the instructions.",
+        "timerText": "The QR code valid for",
+        "errorMessage": "QR code has expired. Please go back, update it, and try scanning again."
+      },
+      "mobile": {
+        "title": "Authentication with KEP",
+        "description": "This is a method of verifying identity using a qualified electronic signature (KEP)",
+        "buttonText": "Authenticate",
+        "titleModal": "Authentication"
+      },
+      "signSuccessNotification": "Data signed successfully.",
+      "signRejectedNotification": "Please try again. If you still see this message, please contact your signature provider for help.",
+      "signRejectedNotificationTitle": "Something went wrong.",
+      "signExpiredNotificationTitle": "Signing expired",
+      "signExpiredNotificationMessage": "The signing session has expired due to inactivity. Please try again.",
+      "maxWaitingTimeReachedTitle": "Signing timeout",
+      "maxWaitingTimeReached": "Maximum waiting time has been reached. Please check your application status later or try signing again."
+    },
+    "paymentWidget": {
+      "pay": "Pay"
+    },
+    "creditCardList": {
+      "title": "Payment cards",
+      "noCards": "Your saved cards will appear here",
+      "removeCard": "Remove card",
+      "addNewCard": "Add new card",
+      "loadingError": "Failed to load cards. Please try again.",
+      "removeConfirmTitle": "Remove card {{maskedNumber}}",
+      "removeConfirmText": "Are you sure you want to remove this card? This action can't be undone, and you'll need to add it again to use it for future payments.",
+      "remove": "Remove",
+      "cancel": "Cancel"
+    },
+    "personalRecommendations": {
+      "header": "Personal recommendations",
+      "description": "We can review available information in existing registry records and propose services, that might be interesting personally for you.",
+      "buttonCaption": "Give it a try"
+    },
+    "guidesList": {
+      "readTime": "{{count}} min read",
+      "videoDuration": "{{value}} duration"
+    },
+    "breadcrumbs": {
+      "homePage": "Home",
+      "news": "News",
+      "services": "Demo services",
+      "publishedOn": "Published on",
+      "guides": "Guides",
+      "myData": "My Data",
+      "termsAndConditions": "Terms and Conditions",
+      "updatedOn": "Updated on",
+      "contactUs": "Contact us",
+      "aboutUs": "About us",
+      "search": "Search results"
+    },
+    "contactUs": {
+      "fullName": "Full name",
+      "fullNamePlaceholder": "Last name, First Name",
+      "email": "Email",
+      "emailPlaceholder": "Enter email",
+      "symbols": "Symbols",
+      "inquiryText": "Request description",
+      "inquiryTextPlaceholder": "Provide details about your request",
+      "acceptTermsLink": "the terms",
+      "sendApplication": "Send request",
+      "recaptchaNotice": "This site is protected by reCAPTCHA and the Google <privacy>Privacy Policy</privacy> and <terms>Terms of Service</terms> apply.",
+      "successModal": {
+        "title": "Application is sent",
+        "publicId": "Application ID: {{publicId}}",
+        "return": "Return to Home page",
+        "acceptedTitle": "Your request is accepted",
+        "acceptedDescription": "Your request has been accepted and queued for sending.",
+        "acceptedRequestId": "Request ID: {{requestId}}",
+        "description": "Your application has been successfully sent."
+      },
+      "validation": {
+        "fullNameRequired": "Full name is required.",
+        "fullNameMinLength": "Full name must be at least 3 characters.",
+        "fullNameMaxLength": "Full name must not exceed 128 characters.",
+        "emailRequired": "Email address is required.",
+        "emailInvalidFormat": "Email address format is invalid.",
+        "emailMaxLength": "Email must not exceed 320 characters.",
+        "consentRequired": "Please accept the terms to proceed.",
+        "required": "{{field}} is required.",
+        "formatValidationError": "{{field}} format is invalid.",
+        "inquiryTextMinError": "Request description must be at least 15 characters.",
+        "inquiryTextMaxError": "Request description must not exceed 1500 characters.",
+        "serverErrors": {
+          "FULL_NAME_REQUIRED": "Full name is required.",
+          "EMAIL_ADDRESS_REQUIRED": "Email address is required.",
+          "EMAIL_ADDRESS_INVALID_FORMAT": "Email address format is invalid.",
+          "APPLICATION_DESCRIPTION_REQUIRED": "Request description is required.",
+          "APPLICATION_DESCRIPTION_TOO_SHORT": "Request description must be at least 15 characters.",
+          "APPLICATION_DESCRIPTION_TOO_LONG": "Request description must not exceed 1500 characters.",
+          "CONSENT_REQUIRED": "Consent is required.",
+          "CONSENT_NOT_VALID": "Consent must be accepted.",
+          "LANGUAGE_REQUIRED": "Language is required.",
+          "INVALID_CHARACTERS": "The field contains invalid characters.  Please check and try again.",
+          "FULL_NAME_TOO_SHORT": "Full name must be at least 3 characters.",
+          "FULL_NAME_TOO_LONG": "Full name must not exceed 128 characters.",
+          "EMAIL_ADDRESS_TOO_LONG": "Email must not exceed 320 characters."
+        },
+        "fullNameInvalidFormat": "Full name format is invalid."
+      },
+      "acceptTerms": "I accept the terms related to the application."
+    },
+    "moreArticles": {
+      "title": "More articles",
+      "prevAriaLabel": "Previous articles",
+      "nextAriaLabel": "Next articles"
+    },
+    "pagination": {
+      "firstPage": "First page",
+      "previousPage": "Previous page",
+      "nextPage": "Next page",
+      "lastPage": "Last page",
+      "page": "Page {{page}}"
+    },
+    "searchInput": {
+      "searchButton": "Search",
+      "validationMinLength": "Enter at least 3 symbols",
+      "cancelLabel": "Cancel",
+      "errorTitle": "Could not complete your request.",
+      "errorDescription": "An error occurred. Please try again.",
+      "errorRetryLabel": "Try again",
+      "groups": {
+        "services": "Services",
+        "news": "News",
+        "guides": "Guides"
+      }
+    },
+    "loading": "Loading",
+    "emptyState": {
+      "backButton": "Back",
+      "services": {
+        "title": "No services available yet",
+        "message": "There are no integrated services in this category at the moment. We're working on adding them soon — please stay tuned."
+      },
+      "guides": {
+        "title": "No guides available yet",
+        "message": "There are no guides at the moment. We're working on adding them soon — please stay tuned."
+      },
+      "news": {
+        "title": "No articles available yet",
+        "message": "There are no articles at the moment. We're working on adding them soon — please stay tuned."
+      }
+    },
+    "aiChat": {
+      "openChat": "{{label}} — open chat",
+      "closeChat": "Close chat",
+      "online": "Online",
+      "offline": "Offline",
+      "connecting": "Connecting…",
+      "clearChat": "Clear chat",
+      "minimize": "Minimize",
+      "expand": "Expand",
+      "collapse": "Collapse",
+      "loadingHistory": "Loading conversation…",
+      "unavailablePlaceholder": "Assistant is unavailable",
+      "messageLabel": "Message",
+      "send": "Send",
+      "stop": "Stop",
+      "hint": "Enter to send · Shift+Enter for a new line",
+      "typing": "Assistant is typing",
+      "stopped": "Stopped",
+      "errorMessage": "Could not get a response. Check your connection and try again.",
+      "retry": "Retry"
+    }
+  },
+  "domains": {
+    "appSections": {
+      "myServices": {
+        "title": "My Services",
+        "description": "Here are the services you've ordered or which require additional information from you. Completed services can be found in the 'Service's history' section."
+      },
+      "myNotifications": {
+        "title": "Notifications",
+        "description": "This is where you'll find updates on your requested services."
+      },
+      "cardList": {
+        "title": "My Data"
+      },
+      "delegations": {
+        "title": "Delegations"
+      }
+    },
+    "user": {
+      "pin": "Personal ID",
+      "voen": "Organization ID",
+      "organizationName": "Organization name",
+      "position": "Position",
+      "naturalPersonInfo": "This profile is not associated with any legal entities or individual entrepreneurs."
+    },
+    "form": {
+      "messages": {
+        "mandatoryFields": "Fields marked with * are required.",
+        "dataSavedSuccessfully": "Data saved successfully."
+      }
+    },
+    "userRoles": {
+      "entrepreneur": "Individual entrepreneur",
+      "legalEntity": "Legal entity",
+      "naturalPerson": "Natural person"
+    }
+  },
+  "pages": {
+    "login": {
+      "authorizeButtonLabel": "Sign In",
+      "searchPlaceholder": "Search for services, guides and news"
+    },
+    "notificationsList": {
+      "title": "Notifications",
+      "emptyPlaceholder": {
+        "title": "Hello, {{userName}}!",
+        "message": "Notifications regarding your service outcomes will appear here. You may also browse your applications or verify your personal details in your profile."
+      },
+      "notification": {
+        "newOne": "New",
+        "hide": "Show less",
+        "show": "Show more",
+        "paginationNoCount": "Messages {{from}}-{{to}}",
+        "receiptButton": "E-Receipt"
+      }
+    },
+    "processInstances": {
+      "catalogCard": {
+        "title": "Looking for available services?",
+        "description": "If you want to request a service, please, review catalog, available on the portal.",
+        "viewCatalogButton": "View service catalog"
+      },
+      "components": {
+        "tabs": {
+          "inProgress": "Active services",
+          "closed": "Service's history"
+        },
+        "table": {
+          "emptyPlaceholderActive": "No active services found.",
+          "emptyPlaceholderEnded": "No received services yet.",
+          "columns": {
+            "businessKey": "Service ID",
+            "name": "Service",
+            "status": "Execution status",
+            "endDateTime": "Completion date",
+            "result": "Execution result",
+            "startDateTime": "Start date"
+          },
+          "button": {
+            "continue": "Continue",
+            "downloadExcerpt": "Download excerpt"
+          }
+        }
+      }
+    },
+    "profile": {
+      "title": "Profile",
+      "settings": {
+        "title": "Notification settings",
+        "errorNotification": "Failed to get data from the server. Please refresh the page.",
+        "errorReading": "Reading error",
+        "turnOffMessage": "Turn off notifications",
+        "receiveMessage": "Receive notifications",
+        "email": "Email",
+        "enterEmailAddress": "Add email",
+        "hintEmail": "You have disabled email notifications. To stay informed about service execution, please enable email notifications.",
+        "hintEmailActive": "You will receive email notifications about service execution!",
+        "stayInformed": "Stay informed. Add your email to get important notifications from the service.",
+        "yes": "Yes, turn off",
+        "no": "No, keep receiving"
+      },
+      "signInfo": "Can sign applications"
+    },
+    "profileEdit": {
+      "backToProfile": "To profile",
+      "addEmailTitle": "Enter your email address",
+      "editEmailTitle": "Enter a new email address",
+      "submitButton": "Next",
+      "validation": {
+        "emailPattern": "Check the specified email address.",
+        "emailMatchesCurrentOne": "The new email address matches the current one."
+      },
+      "notifications": {
+        "activatedEmailSuccess": "Email address information has been successfully updated. Communication channel has been activated.",
+        "activatedEmailFail": "Invalid confirmation code",
+        "deactivatedEmailSuccess": "Receiving email notifications disabled."
+      },
+      "fields": {
+        "email": {
+          "label": "Email",
+          "placeholder": "Ex: mahmud@google.com",
+          "hint": "The email address must be in the format 'test@example.com'."
+        }
+      }
+    },
+    "confirmChannel": {
+      "backToProfile": "Back to Profile",
+      "email": {
+        "title": "Confirm your email address",
+        "sidebarDescription": "Please check the inbox of the specified email address, as well as the \"Unwanted Mail\"/\"Spam\" folder. Enter it to confirm your details.",
+        "codeSent": "We have sent a code to {{address}}",
+        "codeInput": {
+          "label": "Code from email",
+          "placeholder": "{{number}} digits"
+        }
+      },
+      "diia": {
+        "title": "Checking the connection with the application",
+        "sidebarDescription": "",
+        "codeSent": "We have sent a code to the 'Diia' application on your smartphone. Enter it to confirm your data.",
+        "codeInput": {
+          "label": "Code from Diia push notification",
+          "placeholder": "{{number}} digits"
+        }
+      },
+      "cancelButton": "Back",
+      "sendAgain": "Resend code",
+      "sendAgainTimeoutMessage": "You can resend the code in {{time}}."
+    },
+    "startForm": {
+      "backLinkCaption": "To available services",
+      "errors": {
+        "formNotFound": {
+          "description": "Perhaps right now the form is being updated to become better. Please try to fill it out later. Contact your administrator for assistance if the error repeats.",
+          "message": "Form not found.",
+          "backLinkTitle": "To Available services"
+        },
+        "processNotFound": {
+          "description": "The service may currently be undergoing updates. Please try again later. If the error continues, please get in touch with the administrator.",
+          "message": "Service not found.",
+          "backLinkTitle": "To Available services"
+        },
+        "processForbidden": {
+          "description": "It looks like you don't have permission to use this service. Please check the service permissions in the service description.",
+          "message": "Access denied.",
+          "backLinkTitle": "To Available services"
+        }
+      }
+    },
+    "task": {
+      "title": "Entering data into the registry",
+      "paymentTitle": "Payment",
+      "paymentDescription": "This step has a time limit. Complete it before your session expires.",
+      "sessionExpiredTitle": "Your session has expired",
+      "sessionExpiredText": "For your security, this session automatically expires after 10 minutes.",
+      "sessionExpiredStartAgain": "Start again",
+      "sessionExpiredBackToServices": "Back to services",
+      "backLinkCaption": "To Ordered services",
+      "signTitle": "Sign your data",
+      "errors": {
+        "formNotFound": {
+          "message": "Form was not found.",
+          "description": "Perhaps right now the form is being updated to become better. Please try to fill it out later. Contact your administrator for assistance if the error repeats.",
+          "backLinkTitle": "To Ordered services"
+        },
+        "taskSuspended": {
+          "message": "The task is not available for execution.",
+          "description": "The service was suspended by the administrator. Contact your administrator for assistance.",
+          "backLinkTitle": "To Ordered services"
+        },
+        "taskCompletedInAnotherTab": {
+          "message": "This task has already been completed.",
+          "description": "The task was completed in another browser tab. Please return to your ordered services list.",
+          "backLinkTitle": "To Ordered services"
+        }
+      }
+    },
+    "cardList": {
+      "title": "My Data",
+      "description": "This page serves as your centralized and secure place for reviewing your personal and services data. Here you can easily view it and make sure that the information in your profile is accurate.",
+      "list": {
+        "emptyPlaceholder": {
+          "message": "No records found in My Data.",
+          "description": "Perhaps you have not been granted the appropriate access rights. Please contact the administrator."
+        }
+      }
+    },
+    "cardPage": {
+      "backLink": "Back to My Data"
+    },
+    "delegations": {
+      "title": "Delegations",
+      "description": "Here you can grant rights to apply for certain services to a selected group of employees. Add an employee and assign the appropriate access permissions.",
+      "list": {
+        "emptyPlaceholder": "We haven’t found employees with delegated rights in your company.",
+        "addEmployee": "Add an employee"
+      },
+      "addEmployee": {
+        "title": "Add an employee",
+        "subtitle": "Search for an employee by ID card number and personal ID.",
+        "idCardNumber": {
+          "label": "ID card series and number",
+          "placeholder": "Enter ID card series and number",
+          "hint": "Series (AA/AB/../AZE) and 7 or 8 digits",
+          "required": "ID card series and number is required",
+          "invalidFormat": "ID card series and number format is invalid"
+        },
+        "pin": {
+          "label": "Personal ID",
+          "placeholder": "Enter personal ID",
+          "hint": "5-7 characters: numbers and uppercase Latin letters.",
+          "required": "Personal ID is required.",
+          "invalidFormat": "Personal ID format is invalid."
+        },
+        "notFoundBanner": "We couldn't find an employee record with matching parameters. Please check entered ID card number and personal ID.",
+        "search": "Search"
+      },
+      "setAccess": {
+        "title": "Set access",
+        "button": "Set access",
+        "serviceControlPanel": {
+          "title": "Allow access to services:",
+          "allowAll": "Allow all",
+          "disallowAll": "Disallow all",
+          "untilRevoked": "Until revoked manually",
+          "dateRangeFromTo": "From {{startDate}} till {{endDate}}",
+          "fromDateUntilRevoked": "From {{startDate}} until revoked manually",
+          "tillDate": "Till {{endDate}}",
+          "permissionPeriod": "Permission period:"
+        },
+        "setPeriodModal": {
+          "title": "Change permission period",
+          "services": "Service",
+          "starts": "Starts",
+          "ends": "Ends",
+          "setCurrentDate": "Set current date",
+          "doNotRestrict": "Do not restrict",
+          "confirm": "Set period"
+        }
+      },
+      "removeEmployee": {
+        "button": "Remove employee",
+        "alreadyRemoved": "Employee was already removed from the delegations list by another director.",
+        "success": "Employee was removed from the delegations list",
+        "modal": {
+          "title": "Remove employee from the list?",
+          "subtitle": "This will revoke any previously granted access to services and remove employee from the delegations list.",
+          "doesntHaveServices": "Employee doesn't have active service(s) right now.",
+          "haveServices": "Employee has {{count}} active service(s) right now and will maintain access to them until services are completed",
+          "remove": "Remove"
+        }
+      },
+      "addSetAccess": "Add and Set access",
+      "employeeAlreadyAdded": "This employee is already added to the list:",
+      "nameSurname": "Name and surname",
+      "pin": "Personal ID",
+      "idCard": "ID card",
+      "lastUpdate": "Last update",
+      "foundEmployee": "Found employee:",
+      "foundDelegation": "This employee is already added to the list:",
+      "hasAccessNone": "Doesn't have access to services",
+      "hasAccess": "Has access to {{count}} service",
+      "hasAccess_plural": "Has access to {{count}} services",
+      "toDelegations": "To delegations",
+      "backToSearch": "Back to search",
+      "updatedBy": "{{date}} by {{fullName}}",
+      "accessWasChanged": "Access rights were changed. Another director has updated employee's access rights. Refresh the page to continue.",
+      "accessRightsChanged": {
+        "title": "Access rights were changed.",
+        "description": "Another director has updated employee's access rights. Refresh the page to continue.",
+        "refreshButton": "Refresh page"
+      },
+      "viewApplicationLog": "View applications log",
+      "appLog": {
+        "title": "Applications log",
+        "tabs": {
+          "activeApplications": "Active services",
+          "applicationHistory": "Service's history"
+        },
+        "processInstances": {
+          "columns": {
+            "service": "Service",
+            "serviceId": "Service ID",
+            "startDate": "Start date",
+            "status": "Status"
+          },
+          "emptyPlaceholderActive": "No active services found."
+        },
+        "historyTasks": {
+          "columns": {
+            "service": "Service",
+            "serviceId": "Service ID",
+            "startDate": "Start date",
+            "endDate": "End date",
+            "status": "Status"
+          },
+          "emptyPlaceholderEnded": "No received services yet."
+        }
+      }
+    },
+    "newsListPage": {
+      "title": "News"
+    },
+    "serviceCatalogPage": {
+      "title": "Demo services"
+    },
+    "servicePage": {
+      "serviceType": "Service",
+      "updatedOn": "Updated on",
+      "serviceOwnerLabel": "Service owner",
+      "costLabel": "Cost",
+      "processingTimeLabel": "Processing time",
+      "applyNowLabel": "Apply now",
+      "phoneLabel": "Phone",
+      "emailLabel": "Email",
+      "workingHoursLabel": "Working Hours",
+      "websiteLabel": "Website",
+      "seeMoreLabel": "See more steps",
+      "seeLessLabel": "See less steps",
+      "legalBasisToggleLabel": "View the legal basis for this service",
+      "keyProvisionsLabel": "Key provisions:",
+      "seeMoreRequirementsLabel": "See more requirements",
+      "seeLessRequirementsLabel": "See less requirements"
+    },
+    "guidesListPage": {
+      "title": "Guides",
+      "tabs": {
+        "all": "All",
+        "articles": "Articles",
+        "video": "Video"
+      }
+    },
+    "searchPage": {
+      "title": "Search results",
+      "searchButton": "Search",
+      "clearAriaLabel": "Clear",
+      "emptyState": {
+        "title": "No materials found for your query",
+        "description": "Make sure all words are spelled correctly. Try different keywords. Try using more general terms.",
+        "filtersTitle": "Found materials do not match selected filters",
+        "resetFilters": "Reset filters",
+        "initialTitle": "Search for services, guides and news",
+        "initialDescription": "Make sure all words are spelled correctly. Try different keywords. Try using more general terms."
+      },
+      "filters": {
+        "showResultsFrom": "Show results from",
+        "categoriesTitle": "All categories",
+        "publishedTitle": "Published",
+        "seeAll": "+ see all",
+        "seeLess": "− see less",
+        "type": {
+          "all": "All types",
+          "service": "Services",
+          "guide": "Guides",
+          "news": "News"
+        },
+        "published": {
+          "all": "All time",
+          "year": "Last year",
+          "month": "Last month",
+          "week": "Last week"
+        }
+      },
+      "resultType": {
+        "service": "Service",
+        "guide": "Guide",
+        "news": "News"
+      },
+      "serviceBanner": {
+        "title": "Looking for a service?",
+        "description": "Review the list of available services, grouped by business events and providers.",
+        "action": "View Catalog"
+      },
+      "showMore": "Show more"
+    },
+    "guideDescriptionPage": {
+      "typeArticle": "Article",
+      "typeVideo": "Video",
+      "updatedAt": "Updated on",
+      "durationLabel": "Duration",
+      "readTimeLabel": "Read",
+      "readTime": "{{count}} min",
+      "additionalInformation": "Additional information",
+      "videoTranscript": "Video transcript"
+    },
+    "header": {
+      "search": {
+        "placeholder": "Search for services, guides and news"
+      }
+    },
+    "publicError": {
+      "errorTag": "Error",
+      "errorTitle": "Oops!",
+      "errorSubtitle": "Unable to complete your request.",
+      "errorDescription": "Something went wrong. Please try again.",
+      "tryAgain": "Try again"
+    },
+    "publicNotFound": {
+      "errorTag": "Error",
+      "title": "404",
+      "subtitle": "Sorry, we can't find that page.",
+      "description": "It seems this is the wrong address, or the page has moved.",
+      "backToHome": "Back to Home"
+    }
+  },
+  "formRenderer": {
+    "customFormioComponents": {
+      "checkbox": {
+        "optionTrue": "Yes",
+        "optionFalse": "No"
+      },
+      "select": {
+        "noOptionsText": "No options available"
+      },
+      "day": {
+        "january": "January",
+        "february": "February",
+        "march": "March",
+        "april": "April",
+        "may": "May",
+        "june": "June",
+        "july": "July",
+        "august": "August",
+        "september": "September",
+        "october": "October",
+        "november": "November",
+        "december": "December"
+      },
+      "dateTime": {
+        "invalidDate": "Invalid date"
+      },
+      "editGrid": {
+        "add": "Add",
+        "addModalTitle": "Add data",
+        "view": "View",
+        "viewModalTitle": "View Data",
+        "save": "Save",
+        "cancel": "Cancel",
+        "edit": "Change",
+        "editModalTitle": "Edit data",
+        "delete": "Delete",
+        "deleteConfirmationTitle": "Delete this entry?",
+        "deleteConfirmationYes": "Yes, delete",
+        "deleteConfirmationNo": "No, leave",
+        "empty": "There are no entries in this table yet",
+        "perPage": "Rows per page",
+        "pagination": "{{from}}-{{to}} with {{count}}",
+        "paginationNoCount": "Lines {{from}}-{{to}}",
+        "aria": {
+          "firstPage": "First Page",
+          "lastPage": "Last Page",
+          "nextPage": "Next Page",
+          "prevPage": "Previous page"
+        },
+        "searchPlaceholder": "Enter 3 or more characters",
+        "searchLabel": "Search",
+        "searchEmptyPlaceholder": "No matches were found that satisfy the search condition",
+        "options": "Options"
+      }
+    },
+    "File is too big; it must be at most {{ size }}": "The size of the uploaded file exceeds {{ size }}. Please compress the file and try again",
+    "File is too small; it must be at least {{ size }}": "The size of the uploaded file is smaller than {{ size }}. Please upload a file of the required size",
+    "Total file size is too big; it must be at most {{ size }}": "The total size of the downloaded files exceeds {{ size }}.",
+    "Total file size is too small; it must be at least {{ size }}": "The total size of the downloaded files is smaller than {{ size }}.",
+    "File is the wrong type; it must be {{ pattern }}": "Supported {{ pattern }} formats. Please upload a supported format file",
+    "You can only select up to {{maxCount}} items.": "You can only select up to {{maxCount}} items",
+    "You must select at least {{minCount}} items.": "You must select at least {{minCount}} items",
+    "File with the same name is already uploaded": "File with the same name is already uploaded",
+    "Please save all rows": "Please save all rows before confirming",
+    "unsavedRowsError": "Please save all rows before confirming",
+    "invalidRowsError": "Please fix errors before confirming",
+    "invalidRowError": "Invalid row. Please fix or delete",
+    "alertMessageWithLabel": "{{label}}: {{message}}",
+    "alertMessage": "{{message}}",
+    "complete": "Sending completed",
+    "errorListHotkey": "Press Ctrl + Alt + X to return to the error list",
+    "errorsListNavigationMessage": "Click to go to the row with the error",
+    "submitError": "Please check the form and correct any errors before continuing",
+    "required": "Required field",
+    "unique": "Field must be unique",
+    "array": "Field must be a list",
+    "array_nonempty": "The field must not be an empty list",
+    "nonarray": "Field must not be a list",
+    "select": "The field contains an invalid selection",
+    "pattern": "The value does not match the required format {{pattern}}",
+    "minLength": "The number of characters allowed is at least {{length}}",
+    "maxLength": "Maximum number of characters is {{length}}",
+    "minWords": "The number of words allowed is at least {{length}}",
+    "maxWords": "Maximum number of words is {{length}}",
+    "min": "Valid values are at least {{min}}",
+    "max": "Valid values are no more than {{max}}",
+    "maxDate": "Dates after {{- maxDate}} are not supported",
+    "minDate": "Dates up to {{- minDate}} are not supported",
+    "maxYear": "Years after {{maxYear}} are not supported",
+    "minYear": "Years up to {{minYear}} are not supported",
+    "invalid_email": "Email address must be in the format name@mail.com",
+    "blacklist_email": "Sorry, mail services of sub-sanctioned companies mail.ru and yandex are prohibited",
+    "invalid_url": "{{field}} must be a valid URL",
+    "invalid_regex": "{{field}} does not match the required {{regex}} format",
+    "invalid_date": "{{field}} is not a valid date",
+    "invalid_day": "{{field}} is not a valid day",
+    "mask": "{{field}} does not match the required format",
+    "valueIsNotAvailable": "Forbidden value",
+    "stripe": "{{stripe}}",
+    "month": "Month",
+    "day": "Day",
+    "year": "Year",
+    "january": "January",
+    "february": "February",
+    "march": "March",
+    "april": "April",
+    "may": "May",
+    "june": "June",
+    "july": "July",
+    "august": "August",
+    "september": "September",
+    "october": "October",
+    "november": "November",
+    "december": "December",
+    "next": "next",
+    "previous": "previous",
+    "cancel": "Сancel",
+    "submit": "Save",
+    "approve": "Confirm",
+    "confirmCancel": "Are you sure you want to cancel?",
+    "saveDraftInstanceError": "Failed to save draft",
+    "saveDraftAuthError": "Failed to save draft",
+    "restoreDraftInstanceError": "Failed to restore draft",
+    "time": "Invalid time",
+    "error": "Please fix the error(s)",
+    "File Name": "File",
+    "Size": "Size",
+    "Drop files to attach,": "Drop a file here",
+    "or": "or",
+    "browse": "select it on your media",
+    "Starting upload.": "Uploading the file",
+    "APIKeyNotUniqueError": "The API key is not unique",
+    "defaultErrorMessage": "Sorry, something went wrong. Please try again",
+    "unauthorizedRequest": "Unauthorized access to the task. Please authenticate and try again.",
+    "taskCompleted": "The task has already been completed. The provision of the service has already been completed",
+    "taskNotAvailable": "The task is not available for execution",
+    "confirmModalTitle": "Please confirm the action",
+    "tooltipFileMinSize": "The value must be a positive number, with a dot as a separator in the case of decimal fractions, with units of B, KB, MB or GB (the value without a unit of measurement will be read in bytes) and not exceed the value of the «File Maximum Size»",
+    "tooltipFileMaxSize": "The value must be a positive number, separated by a dot in the case of decimal fractions, with units of B, KB, MB, or GB (a value without a unit will be read in bytes) and not exceed the default value, which set by registry administrator",
+    "tooltipFileMinTotalSize": "The value must be a positive number, with a dot as a separator in the case of decimal fractions, with measurement units of B, KB, MB or GB (the value without a measurement unit will be read in bytes) and not exceed the value of the field «Maximum total size»",
+    "tooltipFileMaxTotalSize": "The value must be a positive number, separated by a dot in the case of decimal fractions, with units of B, KB, MB, or GB (a value without a unit will be read in bytes) and not exceed the default value of set by registry administrator",
+    "moreThanMaxValueSetByAdministrator": "The maximum value set by the registry administrator has been exceeded",
+    "moreThanMaxValue": "Maximum allowed value exceeded",
+    "checkFieldFormat": "Check field format",
+    "invalidComponentValue": "We noticed an unsupported value was used. No worries, reach out to the registry administrator for a bit of help."
+  },
+  "serverMessages": {
+    "ERROR_NONE": "Executed successfully",
+    "ERROR_NOT_INITIALIZED": "The library is not initialized",
+    "ERROR_BAD_PARAMETER": "Invalid parameter",
+    "ERROR_LIBRARY_LOAD": "An error occurred when loading base libraries",
+    "ERROR_READ_SETTINGS": "An error occurred while reading parameters",
+    "ERROR_TRANSMIT_REQUEST": "An error occurred while transmitting a request to the CA server via HTTP",
+    "ERROR_MEMORY_ALLOCATION": "An error occurred while allocating memory",
+    "WARNING_END_OF_ENUM": "End of enumeration",
+    "ERROR_PROXY_NOT_AUTHORIZED": "Authentication to the proxy server failed or is not possible",
+    "ERROR_NO_GUI_DIALOGS": "Dialogue with the operator is not supported",
+    "ERROR_DOWNLOAD_FILE": "An error occurred while downloading a file from an HTTP server",
+    "ERROR_WRITE_SETTINGS": "An error occurred while writing parameters",
+    "ERROR_CANCELED_BY_GUI": "The operation was canceled by the operator",
+    "ERROR_OFFLINE_MODE": "Access to the CA server is not possible (offline mode is enabled)",
+    "ERROR_KEY_MEDIAS_FAILED": "An error occurred while working with the key media",
+    "ERROR_KEY_MEDIAS_ACCESS_FAILED": "An error occurred while accessing key media",
+    "ERROR_KEY_MEDIAS_READ_FAILED": "An error occurred while reading private key from key media",
+    "ERROR_KEY_MEDIAS_WRITE_FAILED": "An error occurred while writing private key to key media",
+    "WARNING_KEY_MEDIAS_READ_ONLY": "Key media does not support data destruction",
+    "ERROR_KEY_MEDIAS_DELETE": "An error occurred while deleting private key from key media",
+    "ERROR_KEY_MEDIAS_CLEAR": "An error occurred while clearing key media",
+    "ERROR_BAD_PRIVATE_KEY": "An error occurred while opening private key (wrong password or key is damaged)",
+    "ERROR_PKI_FORMATS_FAILED": "An error occurred while parsing or generating data (data is damaged or format is wrong)",
+    "ERROR_CSP_FAILED": "An error occurred while performing cryptographic transformations",
+    "ERROR_BAD_SIGNATURE": "Sorry, the signature did not pass validation. Please try again",
+    "ERROR_AUTH_FAILED": "An error occurred during authentication (authentication data is damaged)",
+    "ERROR_NOT_RECEIVER": "The private key owner is not in the CRL",
+    "ERROR_STORAGE_FAILED": "An error occurred when working with a file-based certificate store and lists of revoked certificates",
+    "ERROR_BAD_CERT": "The certificate is damaged or cannot be used",
+    "ERROR_CERT_NOT_FOUND": "Certificate not found",
+    "ERROR_INVALID_CERT_TIME": "The certificate or the corresponding private key has expired",
+    "ERROR_CERT_IN_CRL": "Certificate is not valid (when checking with CRL)",
+    "ERROR_BAD_CRL": "CRL is damaged",
+    "ERROR_NO_VALID_CRLS": "No valid CRLs were found (perhaps an error occurred while downloading them from the KCA server or downloading is not possible)",
+    "ERROR_GET_TIME_STAMP": "An error occurred while getting time stamp",
+    "ERROR_BAD_TSP_RESPONSE": "An error occurred while parsing the response from the TSP server",
+    "ERROR_TSP_SERVER_CERT_NOT_FOUND": "TSP server certificate not found",
+    "ERROR_TSP_SERVER_CERT_INVALID": "TSP server certificate is not valid (valid CRLs may not be found)",
+    "ERROR_GET_OCSP_STATUS": "An error occurred while trying to get the status of the certificate over the OCSP protocol",
+    "ERROR_BAD_OCSP_RESPONSE": "An error occurred while parsing the response from the OCSP server",
+    "ERROR_CERT_BAD_BY_OCSP": "Certificate is not valid (when checking with the OCSP protocol)",
+    "ERROR_OCSP_SERVER_CERT_NOT_FOUND": "OCSP server certificate not found",
+    "ERROR_OCSP_SERVER_CERT_INVALID": "OCSP server certificate is not valid (valid CRLs may not be found)",
+    "ERROR_LDAP_ERROR": "An error occurred while working with LDAP server",
+    "ERROR_SIGNATURE_EXPIRED": "The difference between the signature and the current time has exceeded the allowed interval",
+    "ERROR_SIGNATURE_DRFO_MISMATCH": "DRFO code of the signature and the user do not match",
+    "ERROR_SIGNATURE_EDRPOU_MISMATCH": "EDRPOU code of the signature and the user do not match",
+    "ERROR_SIGNATURE_NAME_MISMATCH": "Name of the signature and the user do not match",
+    "ERROR_EMPTY_DRFO": "The signature does not contain the DRFO code. Please use another signature",
+    "ERROR_EMPTY_EDRPOU": "You are authenticated as a legal entity. Please use a legal entity key to sign",
+    "ERROR_EMPTY_FULL_NAME": "Use of a seal is not supported. Please use a personalized key",
+    "ERROR_EMPTY_TIME_INFO": "The signature does not contain a time stamp",
+    "ERROR_UNKNOWN_ESEAL": "The seal is not authorized for signing",
+    "ERROR_INVALID_JWT": "The user token does not contain the necessary attributes",
+    "ERROR_NOT_EMPTY_EDRPOU": "You are authenticated as an individual. Please use an individual key to sign",
+    "ERROR_EMPTY_ALLOWED_SUBJECT": "The type of validation rules packet is not specified",
+    "ERROR_NOT_ENTREPRENEUR_SIGNATURE": "You used the key of a representative of a private entrepreneur or a legal entity. Please use your own private entrepreneur key",
+    "ERROR_EMPTY_ENTREPRENEUR_EDRPOU": "You are authenticated as an individual entrepreneur. Please use an individual entrepreneur key to sign",
+    "ERROR_MOCK_SIGN_MISMATCH": "The seal mock verification failed",
+    "ERROR_UNKNOWN": "Something went wrong",
+    "ERROR_EMPTY_TOKEN_EDRPOU": "You are authenticated as an individual. Please use an individual key to sign",
+    "ERROR_EMAIL_ADDRESS_EMPTY": "Field is reqired",
+    "ERROR_EMAIL_ADDRESS_NOT_VALID": "Please check the email address",
+    "data-factory": {
+      "error": {
+        "client-error": "Client error",
+        "header-are-missing": "Mandatory header is missing",
+        "invalid-header-value": "Invalid header value (Ceph misses value for this key)",
+        "file-not-found": "File not found",
+        "method-argument-type-mismatch": "Method argument type mismatch",
+        "authentication-failed": "Authentication failed",
+        "forbidden-operation": "Forbidden operation",
+        "jwt-expired": "JWT expired",
+        "not-found": "Not found",
+        "constraint-violation": "Data-base constraint violation",
+        "signature-violation": "Body signature violation",
+        "unsupported-media-type": "Unsupported media type",
+        "validation-error": "Variable validation error",
+        "runtime-error": "Something got wrong",
+        "third-party-service-unavailable": "Third-party service unavailable",
+        "internal-contract-violation": "Internal contract violation",
+        "timeout-error": "Kafka timeout error",
+        "file-was-changed": "File was changed",
+        "service-unavailable": "Service unavailable"
+      }
+    },
+    "file": {
+      "validation": {
+        "exception": {
+          "format": "Supported {{supportedExtensions}} formats. Please upload a supported format file",
+          "no-extension": "Filename doesn't have any extensions"
+        }
+      }
+    },
+    "process-instance": {
+      "status": {
+        "title": {
+          "pending": "Pending task execution",
+          "in-progress": "In progress",
+          "suspended": "Suspended by administrator",
+          "completed": "Service provided has been completed",
+          "externally-terminated": "Terminated by administrator",
+          "internally-terminated": "Expired",
+          "citizen-pending": "In progress",
+          "citizen-in-progress": "Under processing",
+          "citizen-suspended": "Service temporarily unavailable"
+        }
+      }
+    },
+    "user-task": {
+      "not-exists": "Task with id {{userTaskId}} does not exist",
+      "not-exists-or-completed": "Task does not exist or has already been completed",
+      "already-assigned": "Task {{userTaskId}} was accepted for execution by another employee.",
+      "authorization-error": "No access to task with id {{userTaskId}}"
+    },
+    "file-validator": {
+      "error": {
+        "title": {
+          "encoding": "Inappropriate file encoding.",
+          "max-size": "The file is too large.",
+          "extension": "Inappropriate file format.",
+          "token": "Necessary attributes have not been created in the user management system. Please contact the administrator.",
+          "form-already-exists": "The form's system name is not unique. Please enter the system name that is not used in any registry forms.",
+          "bp-already-exists": "A business process with this system name already exists."
+        },
+        "table-not-found": "Table was not found."
+      }
+    },
+    "group-validator": {
+      "error": {
+        "group": {
+          "required": "The list of groups is mandatory.",
+          "name": {
+            "required": "Group name is mandatory.",
+            "unique": "A group with this name already exists. Please enter a different name.",
+            "regex": "Group name should contain only valid characters."
+          },
+          "process-definition": {
+            "required": "Business process identifiers are required.",
+            "duplicate": "A business process can belong to only one group."
+          }
+        }
+      }
+    },
+    "payment": {
+      "target-status-conflict": "This payment has already moved to status {{targetStatus}} and can no longer be processed.",
+      "idempotency-conflict": "This payment request has already been processed. Please refresh and try again.",
+      "expired": "This payment has expired. Please start a new payment.",
+      "payment-not-found": "Payment {{paymentId}} was not found.",
+      "receipt-not-found": "Receipt for payment {{paymentId}} was not found.",
+      "currency-mismatch": "The selected currency does not match the payment currency.",
+      "partial-payment-not-allowed": "Partial payment is not allowed for this payment.",
+      "minimal-amount-not-reached": "The entered amount {{newAmount}} is below the minimum allowed amount of {{minAmount}}.",
+      "maximal-amount-exceeded": "The entered amount {{newAmount}} exceeds the maximum allowed amount of {{maxAmount}}."
+    }
+  }
+}

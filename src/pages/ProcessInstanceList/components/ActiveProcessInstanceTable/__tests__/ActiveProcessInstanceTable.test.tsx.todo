@@ -1,0 +1,46 @@
+import React from 'react';
+import { shallow } from 'enzyme';
+
+import { ProcessInstanceStatusCode } from '#shared/types/processInstance';
+import ActiveProcessInstanceTable from '../ActiveProcessInstanceTable';
+import ActiveProcessInstanceTableAction from '../../ActiveProcessInstanceTableAction';
+
+describe('ActiveProcessInstanceTable', () => {
+  const props: any = {
+    processInstances: [],
+    getProcessInstances: vi.fn(),
+    filterParams: {
+      page: 0,
+      rowsPerPage: 10,
+    },
+    totalItems: 10,
+    t: vi.fn(),
+    i18n: {
+      language: '',
+    },
+  };
+
+  describe('componentDidMount', () => {
+    it('should load instances', () => {
+      const wrapper = shallow(<ActiveProcessInstanceTable {...props} />);
+      (wrapper.instance() as ActiveProcessInstanceTable).componentDidMount();
+      expect(props.getProcessInstances).toHaveBeenCalled();
+    });
+  });
+
+  describe('columnDefinitions', () => {
+    it('should render ActiveProcessInstanceTableAction when status is pending', () => {
+      const processInstance = {
+        status: { code: ProcessInstanceStatusCode.PENDING },
+      };
+      const wrapper = shallow(<ActiveProcessInstanceTable {...props} />);
+      const TableActions = (wrapper.instance() as ActiveProcessInstanceTable)
+        .columnDefinitions('').find(({ property }) => {
+          return property === 'status';
+        })?.Component as React.ElementType;
+      const tableActions = shallow(<TableActions item={processInstance} />);
+
+      expect(tableActions.find(ActiveProcessInstanceTableAction).exists()).toBeTruthy();
+    });
+  });
+});

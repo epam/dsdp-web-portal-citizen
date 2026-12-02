@@ -1,0 +1,22 @@
+import React from 'react';
+import { shallow } from 'enzyme';
+import Link from '#web-components/components/Link';
+import Typography from '#web-components/components/Typography';
+import LinkBack from '../LinkBack';
+
+describe('LinkBack', () => {
+  it('should contain a link to passed location', () => {
+    const wrapper = shallow(<LinkBack to="/link" />);
+    expect(wrapper.find(Link).find({ to: '/link' }).exists()).toBeTruthy();
+  });
+
+  it('should contain a class to passed location', () => {
+    const wrapper = shallow(<LinkBack to="/link" classNameLink="classNameLink" />);
+    expect(wrapper.find(Link).props().className?.includes('classNameLink')).toBeTruthy();
+  });
+
+  it('should contain a class to passed location', () => {
+    const wrapper = shallow(<LinkBack to="/link" classNameTitle="classNameTitle" />);
+    expect(wrapper.find(Typography).props().className?.includes('classNameTitle')).toBeTruthy();
+  });
+});

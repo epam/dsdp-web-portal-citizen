@@ -1,0 +1,20 @@
+import React from 'react';
+import { shallow } from 'enzyme';
+
+import ErrorNavLink from '../ErrorNavLink';
+
+vi.mock('react-redux', () => {
+  const redux = vi.requireActual('react-redux');
+  return {
+    ...redux,
+    useDispatch: vi.fn(),
+  };
+});
+
+describe('ErrorNavLink', () => {
+  it('ErrorNavLink should render child', () => {
+    const buttonText = 'some text';
+    const wrapper = shallow(<ErrorNavLink to="/" title="title"> {buttonText} </ErrorNavLink>);
+    expect(wrapper.contains(buttonText)).toBeTruthy();
+  });
+});

@@ -1,0 +1,166 @@
+import { combineEpics } from 'redux-observable';
+import { Action } from '@reduxjs/toolkit';
+import { RootState } from './rootReducer';
+
+import { getAvatarEpic, getUserInfoEpic, userLoginEpic } from './currentUser';
+import {
+  getFormByTaskIdEpic, getPendingTaskEpic, saveTaskEpic,
+} from './userTask';
+import { handleNonCriticalErrorsEpic } from './asyncAction';
+import { getProcessInstancesEpic } from './processInstances';
+import {
+  getFormByProcessDefinitionKeyEpic,
+  getProcessDefinitionsEpic,
+  getGroupedProcessDefinitionsEpic,
+} from './processDefinitions';
+import { getProcessInstancesHistoryEpic } from './processInstancesHistory';
+import { onboardingProcessEpic } from './onboarding';
+import {
+  activateChannelEpic,
+  deactivateChannelEpic,
+  getUserSettingsEpic,
+  validateChannelEpic,
+  verifyChannelEpic,
+} from './settings';
+import { acknowledgeNotificationEpic, getNotificationListEpic } from './userNotifications';
+import { getCardEpic, getCardListEpic } from './cards';
+import { getFormEpic } from './forms';
+import {
+  getArticleByIdEpic,
+  getArticlesEpic,
+  getArticlesPaginatedEpic,
+  getFooterEpic,
+  getBusinessEventsEpic,
+  getGlobalContentSettingsEpic,
+  getGuideByIdEpic,
+  getGuidesEpic,
+  getGuidesPaginatedEpic,
+  getPublicPageEpic,
+  getHeaderEpic,
+  getSignInModalEpic,
+  getAiChatContentEpic,
+  getRelatedArticlesEpic,
+  getServiceByIdEpic,
+  getServiceCatalogEpic,
+  getServiceCategoriesEpic,
+  getServiceProvidersEpic,
+  getServicesEpic,
+  getGroupServicesEpic,
+  searchCmsContentEpic,
+  searchPageEpic,
+  searchPageLoadMoreEpic,
+  getMyDataEpic,
+  getTermsAndConditionsEpic,
+  getAboutUsEpic,
+} from './cmsContent';
+import {
+  createApplicationEpic,
+  getApplicationStepStatusEpic,
+  pollSignStatusEpic,
+  submitApplicationStepEpic,
+  processNextApplicationStepEpic,
+} from './applications';
+import { submitContactUsEpic, getContactUsContentEpic } from './contactUs';
+import {
+  getDelegationsEpic,
+  employeeLookupEpic,
+  createDelegationEpic,
+  getDelegationEpic,
+  getDelegationServicesEpic,
+  setDelegationServicesEpic,
+  deleteDelegationServicesEpic,
+  removeDelegationEpic,
+  toggleDelegationServiceEpic,
+  updateDelegationServicePeriodEpic,
+  getDelegationRuntimeInstancesCountEpic,
+} from './delegations';
+import {
+  getDelegationProcessInstancesEpic,
+  getDelegationHistoryTasksEpic,
+} from './delegationAppLog';
+import {
+  checkAiChatHealthEpic,
+  clearAiChatEpic,
+  loadAiChatHistoryEpic,
+  persistAiChatSessionEpic,
+  sendAiChatMessageEpic,
+  stopAiChatGenerationEpic,
+} from './aiChat';
+
+export const rootEpic = combineEpics<Action, Action, RootState>(
+  userLoginEpic,
+  getUserInfoEpic,
+  getAvatarEpic,
+  activateChannelEpic,
+  deactivateChannelEpic,
+  getUserSettingsEpic,
+  validateChannelEpic,
+  verifyChannelEpic,
+  handleNonCriticalErrorsEpic,
+  getProcessDefinitionsEpic,
+  getFormByTaskIdEpic,
+  getProcessInstancesEpic,
+  getProcessInstancesHistoryEpic,
+  getPendingTaskEpic,
+  getFormByProcessDefinitionKeyEpic,
+  onboardingProcessEpic,
+  saveTaskEpic,
+  getNotificationListEpic,
+  acknowledgeNotificationEpic,
+  getGroupedProcessDefinitionsEpic,
+  getCardEpic,
+  getCardListEpic,
+  getFormEpic,
+  getArticlesEpic,
+  getGuideByIdEpic,
+  getGuidesEpic,
+  getGuidesPaginatedEpic,
+  getPublicPageEpic,
+  getServicesEpic,
+  getServiceByIdEpic,
+  getArticleByIdEpic,
+  searchCmsContentEpic,
+  searchPageEpic,
+  searchPageLoadMoreEpic,
+  getRelatedArticlesEpic,
+  getGlobalContentSettingsEpic,
+  getArticlesPaginatedEpic,
+  getHeaderEpic,
+  getSignInModalEpic,
+  getAiChatContentEpic,
+  getFooterEpic,
+  getServiceCatalogEpic,
+  getBusinessEventsEpic,
+  getServiceCategoriesEpic,
+  getServiceProvidersEpic,
+  getGroupServicesEpic,
+  getMyDataEpic,
+  getTermsAndConditionsEpic,
+  getAboutUsEpic,
+  createApplicationEpic,
+  submitApplicationStepEpic,
+  getApplicationStepStatusEpic,
+  pollSignStatusEpic,
+  submitContactUsEpic,
+  getContactUsContentEpic,
+  getDelegationsEpic,
+  employeeLookupEpic,
+  createDelegationEpic,
+  getDelegationEpic,
+  getDelegationServicesEpic,
+  setDelegationServicesEpic,
+  deleteDelegationServicesEpic,
+  removeDelegationEpic,
+  toggleDelegationServiceEpic,
+  updateDelegationServicePeriodEpic,
+  getDelegationRuntimeInstancesCountEpic,
+  getDelegationProcessInstancesEpic,
+  getDelegationHistoryTasksEpic,
+  processNextApplicationStepEpic,
+  checkAiChatHealthEpic,
+  loadAiChatHistoryEpic,
+  sendAiChatMessageEpic,
+  stopAiChatGenerationEpic,
+  clearAiChatEpic,
+  persistAiChatSessionEpic,
+);

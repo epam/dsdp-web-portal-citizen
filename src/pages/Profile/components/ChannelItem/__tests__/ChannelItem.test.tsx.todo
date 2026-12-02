@@ -1,0 +1,74 @@
+import React from 'react';
+import { shallow } from 'enzyme';
+
+import { CheckMarkIcon } from '#web-components/components/Icons';
+import Typography from '#web-components/components/Typography';
+import InlineButton from '#web-components/components/InlineButton';
+import Button from '#web-components/components/Button';
+
+import ChannelItem from '..';
+
+function getProps(channel: string | undefined, isActive: boolean, onEdit?: () => void) {
+  return {
+    channel,
+    isActive,
+    label: 'label',
+    placeholder: <span>placeholder</span>,
+    icon: CheckMarkIcon,
+    text: {
+      hint: 'hint',
+      hintActive: 'hint',
+    },
+    onEdit,
+  };
+}
+
+vi.mock('@material-ui/core', () => ({
+  ...vi.requireActual('@material-ui/core'),
+  useMediaQuery: vi.fn(),
+}));
+
+describe('ChannelItem', () => {
+  it('placeholder should be rendered', () => {
+    const props = getProps(undefined, false);
+    const wrapper = shallow(<ChannelItem {...props} />);
+
+    const span = wrapper.find('span');
+    expect(span).toHaveLength(1);
+  });
+
+  it('should be rendered icon for edit channel', () => {
+    const props = getProps('channel', false, vi.fn());
+    const wrapper = shallow(<ChannelItem {...props} />);
+
+    const icon = wrapper.find(InlineButton);
+    expect(icon).toHaveLength(1);
+
+    const typography = wrapper.find(Typography);
+    expect(typography).toHaveLength(2);
+  });
+
+  it('channel is active', () => {
+    const props = getProps('channel', true);
+    const wrapper = shallow(<ChannelItem {...props} />);
+
+    const typography = wrapper.find(Typography);
+    expect(typography).toHaveLength(2);
+
+    const button = wrapper.find(Button);
+    expect(button).toHaveLength(1);
+    expect(button.props().children).toBe('settings.turnOffMessage');
+  });
+
+  it('channel is not active', () => {
+    const props = getProps('channel', false);
+    const wrapper = shallow(<ChannelItem {...props} />);
+
+    const typography = wrapper.find(Typography);
+    expect(typography).toHaveLength(2);
+
+    const button = wrapper.find(Button);
+    expect(button).toHaveLength(1);
+    expect(button.props().children).toBe('settings.allowMessages');
+  });
+});

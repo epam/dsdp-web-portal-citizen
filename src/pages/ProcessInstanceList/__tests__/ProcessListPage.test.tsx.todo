@@ -1,0 +1,60 @@
+import React from 'react';
+import { shallow } from 'enzyme';
+import { selectProcessInstancesIsLoading } from 'store/processInstances';
+
+import StandardLayout from 'components/Layouts/Standard';
+
+import ProcessInstanceListPage from '../ProcessInstanceListPage';
+
+vi.mock('react-redux', () => {
+  const redux = vi.requireActual('react-redux');
+  return {
+    ...redux,
+    // eslint-disable-next-line @typescript-eslint/ban-types
+    useSelector: () => (fn: Function) => fn(),
+    useDispatch: vi.fn(),
+  };
+});
+
+vi.mock('react-i18next', () => {
+  const reactI18n = vi.requireActual('react-i18next');
+  const t = (arg: string) => arg;
+  return {
+    ...reactI18n,
+    useTranslation: () => ({
+      t,
+      i18n: {
+        t,
+      },
+    }),
+  };
+});
+
+vi.mock('store/processInstances', () => ({
+  getProcessInstancesClean: vi.fn(),
+  getProcessInstancesRequest: vi.fn(),
+  selectProcessInstances: vi.fn(),
+  selectProcessInstancesIsLoaded: vi.fn(),
+  selectProcessInstancesIsLoading: vi.fn(),
+}));
+
+vi.mock('react-router', () => {
+  return {
+    useHistory: () => ({ location: { search: '' } }),
+    withRouter: vi.fn().mockImplementation((f) => f),
+  };
+});
+
+const selectProcessInstancesIsLoadingMock = selectProcessInstancesIsLoading as vi.MockedFunction<
+  typeof selectProcessInstancesIsLoading
+>;
+
+describe('ProcessListPage', () => {
+  describe('ActiveProcessInstanceTable', () => {
+    it('should update list only if not loaded', () => {
+      selectProcessInstancesIsLoadingMock.mockReturnValue(false);
+      const wrapper = shallow(<ProcessInstanceListPage />);
+      expect(wrapper.find(StandardLayout).props().isLoading).toBeTruthy();
+    });
+  });
+});
